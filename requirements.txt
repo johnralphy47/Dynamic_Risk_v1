@@ -1,0 +1,7 @@
+httpx
+langgraph
+langchain
+beautifulsoup4
+sentence-transformers
+numpy
+google-genai
